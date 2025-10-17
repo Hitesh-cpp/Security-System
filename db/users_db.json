@@ -1,0 +1,50 @@
+{
+    "priya": {
+        "password": "2d7a524a3ba38471b44155daf4c0c8c9db16ac89741d5ba6c39e5aab962e9a11",
+        "role": "user"
+    },
+    "hitesh": {
+        "password": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+        "role": "user"
+    },
+    "admin": {
+        "password": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+        "role": "admin"
+    },
+    "hello": {
+        "password": "d7b0bbea3a935222c4198c38e30b2eb3e111d11dea87fa53547eac1c8a4ff03b",
+        "role": "user"
+    },
+    "hello1": {
+        "password": "486ea46224d1bb4fb680f34f7c9ad96a8f24ec88be73ea8e5a6c65260e9cb8a7",
+        "role": "user"
+    },
+    "admin1": {
+        "password": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+        "role": "admin"
+    },
+    "herry": {
+        "password": "96d9632f363564cc3032521409cf22a852f2032eec099ed5967c0d000cec607a",
+        "role": "admin"
+    },
+    "pirya": {
+        "password": "2d7a524a3ba38471b44155daf4c0c8c9db16ac89741d5ba6c39e5aab962e9a11",
+        "role": "admin"
+    },
+    "maham": {
+        "password": "2d7a524a3ba38471b44155daf4c0c8c9db16ac89741d5ba6c39e5aab962e9a11",
+        "role": "user"
+    },
+    "tayaba": {
+        "password": "9af2921d3fd57fe886c9022d1fcc055d53a79e4032fa6137e397583884e1a5de",
+        "role": "admin"
+    },
+    "laksh": {
+        "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+        "role": "user"
+    },
+    "laksh1": {
+        "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+        "role": "admin"
+    }
+}
